@@ -47,7 +47,7 @@ title: "Projects"
 ## Shiny apps
 
 1.  [Избори в България!](https://01a220c9-bafe-bf76-96cb-5b41c673b4ab.share.connect.posit.cloud/)
-2.  [Inflation in EU!](https://nickydy.shinyapps.io/inflation/)
+2.  [Inflation in EU!](https://01a2221f-8f63-9eef-c6e8-70b84f18ccfd.share.connect.posit.cloud/)
 3.  [Демография на България!](https://nickydy.shinyapps.io/demography/)
 4.  [Климатът на България!](https://nickydy.shinyapps.io/climate/)
 5.  [Цени на селскостопанска продукция в ЕС!](https://ndapps.shinyapps.io/agri/)
