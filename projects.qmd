@@ -47,10 +47,6 @@ title: "Projects"
 ## Shiny apps
 
 1.  [Избори в България!](https://01a220c9-bafe-bf76-96cb-5b41c673b4ab.share.connect.posit.cloud/)
-2.  [Inflation in EU!](https://01a2221f-8f63-9eef-c6e8-70b84f18ccfd.share.connect.posit.cloud/)
-3.  [Демография на България!](https://nickydy.shinyapps.io/demography/)
-4.  [Климатът на България!](https://nickydy.shinyapps.io/climate/)
-5.  [Цени на селскостопанска продукция в ЕС!](https://ndapps.shinyapps.io/agri/)
-6.  [Евростат за България!](https://01a220cf-9fd5-91b4-fbcb-083521d95050.share.connect.posit.cloud/)
-7.  [Чистота на водите в България!](https://ndapps.shinyapps.io/und_water/)
-8.  [Времето в България!](https://ndapps.shinyapps.io/weather_bg/)
+2.  [Климатът на България!](https://01a22605-9840-dce1-94b2-59c46fdaf737.share.connect.posit.cloud/)
+3.  [Евростат за България!](https://01a220cf-9fd5-91b4-fbcb-083521d95050.share.connect.posit.cloud/)
+4.  [Чистота на водите в България!](https://01a2260d-3ebf-cab4-07ae-90b1ca12decc.share.connect.posit.cloud/)
