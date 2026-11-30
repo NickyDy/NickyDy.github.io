@@ -14,20 +14,17 @@ title: "Projects"
 
 ## Other projects
 
-1.  [Using inferential statistics to analyze questionnaire qualitative data about physical exercise!](https://rpubs.com/NickD/928782)
-2.  [Using some popular ML algorithms to predict churning!](https://rpubs.com/NickD/928815)
-3.  [Sentiment analysis of Amazon employee reviews in Glassdoor!](https://rpubs.com/NickD/932396)
-4.  [Using some widely-used ML models to predict bike rentals!](https://rpubs.com/NickD/934112)
-5. [Credit risk analysis using ML models!](https://rpubs.com/NickD/968173)
-6. [Stroke prediction with FFTrees algorithm!](https://rpubs.com/NickD/971654)
-7. [Modelling bank default with FFTrees!](https://rpubs.com/NickD/972801)
-8. [Exploratory data analysis, inferential statistics, modeling, and visualizations!](https://rpubs.com/NickD/976932)
-9. [Data management and visualization!](https://rpubs.com/NickD/1026895)
-10. [How socio-demographics influence media consumption?](https://rpubs.com/NickD/1275431)
+1. [Using inferential statistics to analyze questionnaire qualitative data about physical exercise!](https://01a22ae8-107b-7f1e-0e5a-9d9094ef906d.share.connect.posit.cloud/)
+2. [Using some widely-used ML models to predict bike rentals!](https://01a22b0e-4d55-e8eb-69cc-eb2f118ada94.share.connect.posit.cloud/)
+3. [Credit risk analysis using ML models!](https://01a22b22-6d92-f308-679b-a68059378fac.share.connect.posit.cloud/)
+4. [Stroke prediction with FFTrees algorithm!](https://01a22b29-4c18-a8cb-da37-a9775ddfd6aa.share.connect.posit.cloud/)
+5. [Modelling bank default with FFTrees!](https://01a22b2e-63ac-714d-2837-bcfb728f99c4.share.connect.posit.cloud/)
+6. [Data management and visualization!](https://01a22670-2e75-dd57-4249-1e87f5aedcd3.share.connect.posit.cloud/)
+7. [How socio-demographics influence media consumption?](https://01a22663-cd5e-76da-4f28-06f20245fc9b.share.connect.posit.cloud/)
 
 ## Shiny apps
 
-1.  [Избори в България!](https://01a220c9-bafe-bf76-96cb-5b41c673b4ab.share.connect.posit.cloud/)
-2.  [Климатът на България!](https://01a22605-9840-dce1-94b2-59c46fdaf737.share.connect.posit.cloud/)
-3.  [Евростат за България!](https://01a220cf-9fd5-91b4-fbcb-083521d95050.share.connect.posit.cloud/)
-4.  [Чистота на водите в България!](https://01a2260d-3ebf-cab4-07ae-90b1ca12decc.share.connect.posit.cloud/)
+1. [Избори в България!](https://01a220c9-bafe-bf76-96cb-5b41c673b4ab.share.connect.posit.cloud/)
+2. [Климатът на България!](https://01a22605-9840-dce1-94b2-59c46fdaf737.share.connect.posit.cloud/)
+3. [Евростат за България!](https://01a220cf-9fd5-91b4-fbcb-083521d95050.share.connect.posit.cloud/)
+4. [Чистота на водите в България!](https://01a2260d-3ebf-cab4-07ae-90b1ca12decc.share.connect.posit.cloud/)
